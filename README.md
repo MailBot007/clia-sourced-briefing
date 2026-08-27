@@ -1,11 +1,12 @@
 # CLIA Sourced Briefing
 
 Independent sourced briefing on U.S. CLIA laboratories and workplace drug testing.
+Public. No login. Safe to send to people outside the workgroup.
 
-Live site: https://clia-sourced-briefing.vercel.app/
+## Send these three links
 
-- Briefing: https://clia-sourced-briefing.vercel.app/
-- Evidence: https://clia-sourced-briefing.vercel.app/evidence
-- RedFace: https://clia-sourced-briefing.vercel.app/redface
+- Briefing: https://cdn.jsdelivr.net/gh/MailBot007/clia-sourced-briefing@main/index.html
+- Evidence: https://cdn.jsdelivr.net/gh/MailBot007/clia-sourced-briefing@main/evidence.html
+- RedFace: https://cdn.jsdelivr.net/gh/MailBot007/clia-sourced-briefing@main/redface.html
 
-Public. No login required.
+Repo: https://github.com/MailBot007/clia-sourced-briefing
